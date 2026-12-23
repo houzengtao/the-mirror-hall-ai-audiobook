@@ -1,0 +1,17 @@
+# Core TTS + audio assembly (all versions)
+edge-tts>=7.0
+opencc-python-reimplemented>=0.1.7
+mutagen>=1.47
+imageio-ffmpeg>=0.5
+
+# Chapter video (256-band waveform + wrapped subtitles)
+numpy>=1.24
+Pillow>=10.0
+
+# WordPress publisher (optional: only needed for the upload scripts)
+requests>=2.31
+markdown>=3.5
+
+# YouTube uploader (optional: only needed for the Data API uploaders)
+google-api-python-client>=2.0
+google-auth-oauthlib>=1.0

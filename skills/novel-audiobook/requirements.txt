@@ -1,0 +1,4 @@
+edge-tts>=7.0
+opencc-python-reimplemented>=0.1.7
+mutagen>=1.47
+imageio-ffmpeg>=0.5

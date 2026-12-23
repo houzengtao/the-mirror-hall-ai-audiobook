@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Generated work files
+_video_work/
+*.part.mp4
+*.ass
+*.log
+
+# Local-only / large media downloaded from the Release
+media/
+release_assets/
+_github_export/
+
+# Credentials and OAuth state — never commit these
+.env
+client_secrets.json
+token.json
+upload_state.json
+*.pem
+*.key
+WP_REF_SCRIPT*
